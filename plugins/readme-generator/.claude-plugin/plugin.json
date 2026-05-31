@@ -1,0 +1,10 @@
+{
+  "name": "readme-generator",
+  "description": "Generate, audit, and improve best-practice README files from a GitHub URL or the current project root.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Muhammad Thariq Darobi"
+  },
+  "license": "MIT",
+  "keywords": ["readme", "documentation", "docs", "markdown", "github"]
+}

@@ -1,0 +1,15 @@
+# Python build artifacts (the only things that should be ignored)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# NOTE: do NOT ignore .claude-plugin/, marketplace.json, plugin.json,
+# or anything under plugins/ — those are the marketplace itself and
+# must be committed so Claude Code can clone and read them.

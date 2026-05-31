@@ -1,0 +1,18 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "Muhammad Thariq Darobi"
+  },
+  "description": "Personal collection of Claude Code skills.",
+  "plugins": [
+    {
+      "name": "readme-generator",
+      "source": "./plugins/readme-generator",
+      "description": "Generate, audit, and improve best-practice README files from a GitHub URL or the current project root.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "documentation",
+      "keywords": ["readme", "documentation", "docs", "markdown", "github"]
+    }
+  ]
+}
